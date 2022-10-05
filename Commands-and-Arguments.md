@@ -7,6 +7,11 @@ _RatOS_ has the following commands currently implemented:
  * clear- clears screen
  * time- displays time in 24 Hour Format
  * sysinfo- displays system information 
+   * user
+   * mem
+   * screen
+   * host
+   * ver
  * file- file is for creating and erasing files and folders. It has the following arguments:
 
    * create- creates file
