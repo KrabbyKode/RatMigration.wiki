@@ -3,9 +3,10 @@
 ***
 _RatOS_ has the following commands currently implemented:
 
- * Help- Displays Help info
+ * help- displays Help info
  * clear- clears screen
  * time- displays time in 24 Hour Format
+ * sysinfo- displays system information 
  * file- file is for creating and erasing files and folders. It has the following arguments:
 
    * create- creates file
@@ -16,3 +17,5 @@ _RatOS_ has the following commands currently implemented:
    * readstr- reads specified file
  * shutdown- shuts PC down 
  * restart- restarts PC
+
+The only command that has arguments as of now is the file command. Sysinfo is the next candidate for arguments, as it would be useful to view only certain values (like user and used me)
