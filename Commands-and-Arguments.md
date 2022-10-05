@@ -18,4 +18,4 @@ _RatOS_ has the following commands currently implemented:
  * shutdown- shuts PC down 
  * restart- restarts PC
 
-The only command that has arguments as of now is the file command. Sysinfo is the next candidate for arguments, as it would be useful to view only certain values (like user and used me)
+The only command that has arguments as of now is the file command. Sysinfo is the next candidate for arguments, as it would be useful to view only certain values (like user and usedmem)
