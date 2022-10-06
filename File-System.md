@@ -15,6 +15,6 @@
 ![image](https://user-images.githubusercontent.com/110864428/194194061-6034f8b1-0cb9-44c4-9996-fe49dc6f4328.png)
 
 
-**Reading a file that we created**
+**Reading a file that we created:**
 
 ![image](https://user-images.githubusercontent.com/110864428/194194111-5c6ba050-fd91-4913-ae76-8335d41e9f82.png)
