@@ -12,9 +12,9 @@
 
 **Writing to a file that we created:**
 
-![image](https://user-images.githubusercontent.com/110864428/183554911-1917ad61-3961-4551-9e9f-e63daca884fd.png)
+![image](https://user-images.githubusercontent.com/110864428/194194061-6034f8b1-0cb9-44c4-9996-fe49dc6f4328.png)
 
 
 **Reading a file that we created**
 
-![image](https://user-images.githubusercontent.com/110864428/183555030-7fe5fe65-7cd9-47e6-83f8-50b8ad7cf09b.png)
+![image](https://user-images.githubusercontent.com/110864428/194194111-5c6ba050-fd91-4913-ae76-8335d41e9f82.png)
