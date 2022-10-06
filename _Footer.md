@@ -1,0 +1,1 @@
+Use rmdir and rm the same way you would for touch or mkdir!
