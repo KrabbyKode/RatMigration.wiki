@@ -2,12 +2,12 @@
 
 **Making a Folder:**
 
-![image](https://user-images.githubusercontent.com/110864428/183554280-f1e84df8-b9d0-469d-b1d1-35fbb547c0c7.png)
+![image](https://user-images.githubusercontent.com/110864428/194193608-12bb0a49-9c15-4622-9227-08c39e8a39b9.png)
 
 
 **Making a file inside of the folder we created:**
 
-![image](https://user-images.githubusercontent.com/110864428/183554713-a9ad4202-fdf8-4dd7-aa38-087fc8b5392a.png)
+![image](https://user-images.githubusercontent.com/110864428/194193771-6f3a582f-9dda-4d06-bdad-95fda9791d5c.png)
 
 
 **Writing to a file that we created:**
