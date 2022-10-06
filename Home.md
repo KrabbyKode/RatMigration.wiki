@@ -2,7 +2,7 @@
 
 This is _RatOS_ at first boot:
 
-![image](https://user-images.githubusercontent.com/110864428/183553239-0a3e4714-897c-46dc-9ab4-c50bfb281a5e.png)
+![image](https://user-images.githubusercontent.com/110864428/194190446-c8cb4a29-15c7-4fe9-9ca5-e5c7cfb7ab69.png)
 
 Rat OS was born from an idea that I could make an Operating System. I have always been fascinated with OSs. At first, I tried modifying Windows CE. Then I tried a Linux Distro. Neither of these lasted long. I then used YouTube tutorials, but I had no coding foundation besides Scratch and ZDoom ACS scripting. So this fell through as well.
 
