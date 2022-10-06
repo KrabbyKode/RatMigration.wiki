@@ -19,7 +19,7 @@ _RatOS_ has the following commands currently implemented:
  * shutdown- shuts PC down 
  * info- displays system information 
    * user
-   * mem
+   * mem - currently incorrect.
    * screen
    * host
    * ver
