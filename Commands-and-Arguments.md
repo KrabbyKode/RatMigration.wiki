@@ -1,5 +1,5 @@
 **Commands**
-
+![c-and-a](https://user-images.githubusercontent.com/110864428/194197105-d5267eca-1c48-45d5-93f1-fd9fe4fc2c4d.png)
 ***
 _RatOS_ has the following commands currently implemented:
 
