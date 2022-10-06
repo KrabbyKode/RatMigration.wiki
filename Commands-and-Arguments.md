@@ -23,4 +23,4 @@ _RatOS_ has the following commands currently implemented:
    * screen
    * host
    * ver
- * time- displays time in 24 Hour Format
+ * time- displays time in 12 Hour Format, and date is displayed as "mm-dd-yyyy".
