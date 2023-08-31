@@ -17,8 +17,8 @@ _RatOS_ has the following commands currently implemented:
    * write- writes to specified file
    * cat- reads specified file
  * help- displays Help info
- * reboot- restarts PC
- * shutdown- shuts PC down 
+ * reboot- restarts PC. Due to the nature of RatOS, doing this will reset the whole OS (deleting files and folders)
+ * shutdown- shuts PC down. Just like reboot, it will cause the system to reset all files.
  * info- displays system information 
    * user
    * mem - currently incorrect.
