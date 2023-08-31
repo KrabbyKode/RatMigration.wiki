@@ -2,6 +2,8 @@
 
 ![c-and-a](https://user-images.githubusercontent.com/110864428/194197105-d5267eca-1c48-45d5-93f1-fd9fe4fc2c4d.png)
 
+RatOS uses a command and argument system. This allows the commands to be versatile. Instead of using a bunch of wordy commands like "makefile" or "renamefile", you can use "file" and then the desired argument. It standardizes the experience, so you don't have to guess what kind of command to use (using makefile VS filemake, for instance).
+
 ***
 _RatOS_ has the following commands currently implemented:
 
