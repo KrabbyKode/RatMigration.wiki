@@ -1,4 +1,4 @@
-This is what a freshly booted RatOS looks like:
+**This is what a freshly booted RatOS looks like:**
 ![image](https://github.com/KrabbyKode/RatMigration/assets/110864428/fb94219d-7ae9-453b-a2d0-7c5c14d12c0b)
 
 You are greeted with a prompt to enter a username, then a password. Currently, usernames and passwords are as follows:
@@ -12,3 +12,5 @@ Typing a password or username wrong will give you their respective error message
 
 Entering both the username and password correctly will let you in to the system
 ![image](https://github.com/KrabbyKode/RatMigration/assets/110864428/dff92540-400f-4761-929e-2f81e91af147)
+
+If you don't want all that error spam on your screen, just type **clear**
