@@ -14,3 +14,5 @@ Entering both the username and password correctly will let you in to the system
 ![image](https://github.com/KrabbyKode/RatMigration/assets/110864428/dff92540-400f-4761-929e-2f81e91af147)
 
 If you don't want all that error spam on your screen, just type **clear**
+
+![image](https://github.com/KrabbyKode/RatMigration/assets/110864428/3b716be7-5721-4482-9c2d-82f6d4eadb6c)
